@@ -15,8 +15,8 @@ _This plugin was created through the Backstage CLI_
     ```
 
 ## RHDH configs:
-Dynamic Plugins Config :
+### Dynamic Plugins Config :
            backstage-plugin-servicenow-customfieldext-frontend/rhdh-config/dynamic-plugins-config.yaml
 
-Sample Template : 
+### Sample Template : 
            backstage-plugin-servicenow-customfieldext-frontend/rhdh-config/sampleTemplate.yml           

@@ -1,8 +1,12 @@
-# servicenow-customfieldext-frontend
+# customfieldext-frontend
 
-Welcome to the servicenow-customfieldext-frontend plugin!
+customfieldext-frontend plugin!
+
+This plugin shows an example how to write your own customFieldExtension to fetchData from an external endpoint as part of the execution of the template.
 
 _This plugin was created through the Backstage CLI_
+
+![Alt text for the image](./resources/dynamic%20pull%20data.png "Dynamic Data pulled from an external endpoint")
 
 ## Getting started
 

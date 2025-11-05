@@ -1,0 +1,9 @@
+# Custom ServiceNow Extension
+  - package: './local-plugins/anattama-backstage-plugin-servicenow-customfieldext-frontend-0.1.0.tgz'
+    disabled: false
+    pluginConfig:
+      dynamicPlugins:
+        frontend:
+          backstage-plugin-servicenow-customfieldext-frontend:
+              scaffolderFieldExtensions:
+                  - importName: customFieldExtension
